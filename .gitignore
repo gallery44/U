@@ -1,0 +1,20 @@
+# Kotlin/Java/Gradle
+.gradle/
+/local.properties
+/.idea/
+/.gradle/
+/build/
+/captures/
+output.json
+
+# Android specific
+*.iml
+.gradle
+/local.properties
+/.idea/
+/build
+/captures
+.externalNativeBuild
+
+# Ignore Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
